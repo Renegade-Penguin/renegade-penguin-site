@@ -4,12 +4,12 @@
 
 > Renegade Penguin LLC provides practical security and technology advisory services to organizations in Ohio and nationwide.
 
-The firm provides virtual CISO and CIO style advisory, security assessments, AI security reviews, and education. It is run by one hands-on practitioner with about 16 years of experience across varied technical and operational settings.
+The firm provides virtual CISO and CIO style advisory, program builds, team augmentation, security assessments, and education. It is run by one hands-on practitioner with about 16 years of experience across varied technical and operational settings.
 
 ## Services
 
 - [Advisory]({{ $base }}/services/advisory/): Month to month virtual CISO and CIO style guidance.
-- [Projects]({{ $base }}/services/projects/): Focused security assessments and AI security reviews.
+- [Projects]({{ $base }}/services/projects/): Program builds and team augmentation, with AI security reviews as a scoped option.
 - [Education and speaking]({{ $base }}/services/education-speaking/): Practical cybersecurity education and speaking.
 - [Pricing]({{ $base }}/pricing/): Free 30 minute fit calls and paid assessments credited toward retainers.
 - [Sample scope of work]({{ $base }}/sample-scope-of-work/): An example of how an assessment can be structured.

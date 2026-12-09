@@ -35,8 +35,8 @@ description = "Get ongoing virtual CISO and CIO guidance through a retainer."
 url = "/services/advisory/"
 
 [[groups.services.items]]
-label = "Security Projects"
-description = "Explore fixed-scope assessments, hardening, and AI security reviews."
+label = "Program Build and Augmentation"
+description = "Build a security program from scratch or augment your existing team."
 url = "/services/projects/"
 
 [[groups.services.items]]

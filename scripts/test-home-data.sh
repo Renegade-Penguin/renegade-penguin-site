@@ -48,7 +48,7 @@ for n in names:
             if n != "no-vendor-pitches":
                 assert isinstance(it.get("body"), str) and it["body"].strip(), (n, "item body")
         if n == "built-in-the-open":
-            assert len(d["items"]) == 6, (n, len(d["items"]))
+            assert len(d["items"]) == 9, (n, len(d["items"]))
             for it in d["items"]:
                 assert it.get("url") == "https://github.com/ChiefGyk3D/" + it["title"], (n, it)
                 assert "{{OWNER:" not in it["title"] + it["body"], (n, it)
@@ -162,7 +162,7 @@ assert len(p.secs) == 10, p.secs
 assert [s.lstrip("§") for s in p.secs] == ["01", "02", "03", "04", "05", "06", "07", "08", "09", "10"], p.secs
 assert p.order == ["what-we-do", "not-typical", "worked-with", "how-it-works", "no-vendor-pitches", "built-in-the-open", "speaking", "engagement-models", "behind-the-work", "faq"], p.order
 assert "{{OWNER:" not in p.sec_text.get("built-in-the-open", ""), "owner placeholder remains"
-assert len(p.repo_links) == 6, p.repo_links
+assert len(p.repo_links) == 9, p.repo_links
 assert all(h.startswith("https://github.com/ChiefGyk3D/") and r == "noopener" for h, r in p.repo_links), p.repo_links
 assert p.ww_h3 == 2, "worked-with h3 count %d (group labels only)" % p.ww_h3
 assert p.details == 5, "faq details %d" % p.details
@@ -244,7 +244,7 @@ def check(html):
 
 html = open(out + "/index.html", encoding="utf-8").read()
 counts = check(html)
-assert {3, 4, 6, 11} <= set(counts.values()), counts
+assert {3, 4, 9, 11} <= set(counts.values()), counts
 assert counts["not-typical"] == 11, counts
 assert counts["worked-with"] == 5, counts
 assert "grid-six" not in html

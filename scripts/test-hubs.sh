@@ -179,7 +179,7 @@ def check_steps(root):
     return errs
 
 
-SERVICES = ["Security and IT Advisory", "Security Projects", "AI Security Review", "Education and Speaking"]
+SERVICES = ["Security and IT Advisory", "Program Build", "Team Augmentation", "Education and Speaking"]
 WHO = ["Small Businesses", "Medical and Dental Practices", "Private Aviation", "Critical Infrastructure", "Ohio Organizations"]
 
 errs = []

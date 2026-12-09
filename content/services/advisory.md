@@ -9,7 +9,7 @@ faq = [
   {q = "How does the advisory engagement begin?", a = "It begins with a one-time paid assessment. Part of that fee is credited if the organization signs a retainer within 60 days."},
   {q = "Is the retainer a long-term commitment?", a = "No. The retainer runs month to month with no lock-in."},
   {q = "What does ongoing advisory work include?", a = "It can include roadmaps, policy and risk ownership, vendor evaluation, incident preparation, leadership reporting, and reviews of contracts and security questionnaires."},
-  {q = "What is outside the advisory retainer?", a = "It is not a managed security service, help desk, outsourced IT department, penetration test, legal opinion, or assurance against incidents. Hands-on engineering is scoped as a separate project."},
+  {q = "What is outside the advisory retainer?", a = "It is not a managed security service, help desk, outsourced IT department, penetration test, legal opinion, or assurance against incidents. Hands-on engineering is scoped as a separate program build or team augmentation engagement."},
 ]
 +++
 
@@ -35,7 +35,7 @@ The work is defense first and vendor-neutral. Recommendations are based on your 
 
 ## What is not included
 
-An advisory retainer is not a managed security service, help desk, outsourced IT department, penetration test, legal opinion, or assurance against incidents. Hands-on engineering can be scoped as a separate project when needed.
+An advisory retainer is not a managed security service, help desk, outsourced IT department, penetration test, legal opinion, or assurance against incidents. Penetration testing is available through a trusted partner, scoped and quoted separately. Hands-on engineering can be scoped as a separate program build or team augmentation engagement when needed.
 
 ## How it starts
 

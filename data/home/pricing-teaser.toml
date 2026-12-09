@@ -7,8 +7,8 @@ title = "Advisory"
 body = "Ongoing guidance for decisions, priorities, and program direction."
 
 [[items]]
-title = "Project"
-body = "Defined assessment, architecture, program, or implementation work."
+title = "Build and Augment"
+body = "Program build from scratch, or team augmentation alongside the people you already have."
 
 [[items]]
 title = "Speaking"
