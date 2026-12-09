@@ -19,6 +19,7 @@ soft() {
 }
 
 python3 -I - <<'PY' || soft "(a) data/home files missing or malformed"
+import re
 import tomllib
 
 names = ["hero", "what-we-do", "not-typical", "worked-with", "engagement", "no-vendor-pitches", "built-in-the-open",
@@ -50,7 +51,10 @@ for n in names:
         if n == "built-in-the-open":
             assert len(d["items"]) == 9, (n, len(d["items"]))
             for it in d["items"]:
-                assert it.get("url") == "https://github.com/ChiefGyk3D/" + it["title"], (n, it)
+                REPOS = {"Clouds-Against-Humanity", "siem-docker-stack", "pfsense-siem-stack", "git-your-ship-together", "typo-sniper", "Patch-Gremlin", "AI-security-crash-course", "scrum-around-and-find-out", "Strategic-Herding-of-IT-Tasks"}
+                m = re.fullmatch(r"https://github\.com/ChiefGyk3D/([A-Za-z0-9._-]+)", it.get("url", ""))
+                assert m, (n, "url is not a ChiefGyk3D repo", it)
+                assert m.group(1) in REPOS, (n, "repo slug not in allowlist", it)
                 assert "{{OWNER:" not in it["title"] + it["body"], (n, it)
         if n == "not-typical":
             assert len(d["items"]) == 11, (n, len(d["items"]))

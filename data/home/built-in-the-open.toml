@@ -38,11 +38,11 @@ body = "AI and Security: A Crash Course, with talk materials"
 url = "https://github.com/ChiefGyk3D/AI-security-crash-course"
 
 [[items]]
-title = "scrum-around-and-find-out"
+title = "Scrum Around and Find Out"
 body = "Board as code for GitHub Projects, a bring-your-own-App Action, and a playbook for running Claude, Codex and Copilot as one team"
 url = "https://github.com/ChiefGyk3D/scrum-around-and-find-out"
 
 [[items]]
-title = "Strategic-Herding-of-IT-Tasks"
+title = "Strategic Herding of IT Tasks"
 body = "A portable, provider-neutral harness of roles, packs and habits for people new to working with AI assistants"
 url = "https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks"
