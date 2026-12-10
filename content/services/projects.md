@@ -1,6 +1,6 @@
 +++
 title = "Program Build and Team Augmentation"
-description = "Program builds and team augmentation create or strengthen cybersecurity programs for small and midsize organizations, with documented deliverables and clear exclusions."
+description = "Program builds and team augmentation for small and midsize organizations, with documented deliverables and clear exclusions."
 seoTitle = "Cybersecurity Projects | Renegade Penguin"
 summary = "Build a security program from scratch, or augment the IT and security team you already have."
 weight = 20
