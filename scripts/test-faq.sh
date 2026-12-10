@@ -34,7 +34,7 @@ EXPECT = {
     "/services/projects/": (
         "Renegade Penguin builds cybersecurity programs from scratch for growing small and midsize organizations and works alongside existing IT and security teams to augment or change what they have. Each engagement has documented deliverables and clear exclusions.",
         [
-            ("What systems can a defensive engineering project cover?", "Engagements can cover identity and access, endpoints, servers, networks, cloud services, SaaS, logging, recovery, secure baselines, incident playbooks, architecture, and data flows."),
+            ("What systems can a program build or augmentation engagement cover?", "Engagements can cover identity and access, endpoints, servers, networks, cloud services, SaaS, logging, recovery, secure baselines, incident playbooks, architecture, and data flows."),
             ("Can a project include a security roadmap?", "Yes. Roadmaps can be aligned to NIST CSF, CIS Controls, ISO 27001, or the HIPAA Security Rule."),
             ("How is a project scoped and quoted?", "A scoping call establishes the work before it is quoted. The written scope defines the deliverables and exclusions."),
             ("What can the final deliverables include?", "Deliverables may include findings, prioritized recommendations, configuration changes, diagrams, runbooks, decision records, and a handoff session."),

@@ -1,12 +1,12 @@
 +++
 title = "Program Build and Team Augmentation"
 description = "Program builds and team augmentation for small and midsize organizations, with documented deliverables and clear exclusions."
-seoTitle = "Cybersecurity Projects | Renegade Penguin"
+seoTitle = "Program Build and Team Augmentation | Renegade Penguin"
 summary = "Build a security program from scratch, or augment the IT and security team you already have."
 weight = 20
 lede = "Renegade Penguin builds cybersecurity programs from scratch for growing small and midsize organizations and works alongside existing IT and security teams to augment or change what they have. Each engagement has documented deliverables and clear exclusions."
 faq = [
-  {q = "What systems can a defensive engineering project cover?", a = "Engagements can cover identity and access, endpoints, servers, networks, cloud services, SaaS, logging, recovery, secure baselines, incident playbooks, architecture, and data flows."},
+  {q = "What systems can a program build or augmentation engagement cover?", a = "Engagements can cover identity and access, endpoints, servers, networks, cloud services, SaaS, logging, recovery, secure baselines, incident playbooks, architecture, and data flows."},
   {q = "Can a project include a security roadmap?", a = "Yes. Roadmaps can be aligned to NIST CSF, CIS Controls, ISO 27001, or the HIPAA Security Rule."},
   {q = "How is a project scoped and quoted?", a = "A scoping call establishes the work before it is quoted. The written scope defines the deliverables and exclusions."},
   {q = "What can the final deliverables include?", a = "Deliverables may include findings, prioritized recommendations, configuration changes, diagrams, runbooks, decision records, and a handoff session."},

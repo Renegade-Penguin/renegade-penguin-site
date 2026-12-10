@@ -50,16 +50,19 @@ for n in names:
                 assert isinstance(it.get("body"), str) and it["body"].strip(), (n, "item body")
         if n == "built-in-the-open":
             assert len(d["items"]) == 9, (n, len(d["items"]))
+            slugs = []
             for it in d["items"]:
                 REPOS = {"Clouds-Against-Humanity", "siem-docker-stack", "pfsense-siem-stack", "git-your-ship-together", "typo-sniper", "Patch-Gremlin", "AI-security-crash-course", "scrum-around-and-find-out", "Strategic-Herding-of-IT-Tasks"}
                 m = re.fullmatch(r"https://github\.com/ChiefGyk3D/([A-Za-z0-9._-]+)", it.get("url", ""))
                 assert m, (n, "url is not a ChiefGyk3D repo", it)
                 assert m.group(1) in REPOS, (n, "repo slug not in allowlist", it)
+                slugs.append(m.group(1))
                 assert "{{OWNER:" not in it["title"] + it["body"], (n, it)
+            assert set(slugs) == REPOS and len(slugs) == len(REPOS), (n, "each allowlisted repo exactly once", sorted(slugs))
         if n == "not-typical":
             assert len(d["items"]) == 11, (n, len(d["items"]))
             assert d["items"][0]["title"] == "Systems First", d["items"][0]
-            assert [i["title"] for i in d["items"]][5:11] == ["Travel Data Exposure", "Darknet Perspective", "Every Angle Tested", "Emerging Technology Tracked", "Beyond Compliance", "Evidence Before Claims"], d["items"]
+            assert [i["title"] for i in d["items"]][5:11] == ["Travel Data Exposure", "Darknet Perspective", "Attacker's-Eye View", "Emerging Technology Tracked", "Beyond Compliance", "Evidence Before Claims"], d["items"]
         if n == "engagement":
             assert [i.get("stamp") for i in d["items"]] == ["FREE", "CREDITED", "DELIVERED"]
 b = tomllib.load(open("data/home/behind.toml", "rb"))
