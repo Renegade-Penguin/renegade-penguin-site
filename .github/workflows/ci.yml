@@ -79,6 +79,7 @@ jobs:
     uses: ChiefGyk3D/git-your-ship-together/.github/workflows/bash-ci.yml@fec44540523f39f3432f216d4f409c447d663d36 # v1.42.0
     permissions:
       contents: read
+      pull-requests: read   # bash-ci v1.42.0 classifier job reads the changed-file list
     with:
       test-command: ./scripts/test-check-contrast.sh   # needs no Hugo; the ci job runs the Hugo-based tests
       shfmt-args: "-i 2 -ci"   # the scripts here are 2-space indented; bash-ci defaults to -i 4 -ci
