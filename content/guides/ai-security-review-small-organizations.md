@@ -38,7 +38,7 @@ The output should help leadership make decisions, not merely describe AI risk. F
 
 A practical recommendation might restrict certain information, require organization-managed accounts, assign an owner, change a setting, or pause a use until a vendor answers a specific question. The right control depends on how the tool is used and what information reaches it.
 
-Renegade Penguin handles this work as a [fixed-scope security project](/services/projects/). Broader technical testing, contract negotiation, and implementation are separate scopes. The [sample scope of work](/sample-scope-of-work/) shows how assumptions, exclusions, deliverables, and responsibilities can be documented.
+Renegade Penguin offers this work as a scoped option within a [program build](/services/projects/). Broader technical testing, contract negotiation, and implementation are separate scopes. The [sample scope of work](/sample-scope-of-work/) shows how assumptions, exclusions, deliverables, and responsibilities can be documented.
 
 ## What the review does not promise
 
@@ -58,7 +58,7 @@ Not by default. Broader technical testing is scoped separately when the identifi
 
 ### Will the review create an AI policy?
 
-Acceptable-use expectations are covered, but the exact deliverables depend on the agreed scope. See the [pricing page](/pricing/) for how project work is structured.
+Acceptable-use expectations are covered, but the exact deliverables depend on the agreed scope. See the [pricing page](/pricing/) for how program build work is structured.
 
 ### How can an organization discuss a review?
 

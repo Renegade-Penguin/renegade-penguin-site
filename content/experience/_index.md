@@ -20,7 +20,7 @@ I have worked with or for these companies in the past:
 
 ## Experience Across Different Environments
 
-I have worked across medical, dental, private aviation, critical infrastructure, and managed service provider settings supporting small businesses. Each environment has different constraints, but the basic requirement remains the same: understand what matters, identify credible risks, and improve defenses without losing sight of operations.
+I have worked across medical, dental, private aviation, critical infrastructure, and managed service provider settings supporting small businesses. I have a background in managed service provider work and have built IT and security from scratch in small and midsize organizations. Each environment has different constraints, but the basic requirement remains the same: understand what matters, identify credible risks, and improve defenses without losing sight of operations.
 
 ## Tools and platforms I have worked with
 
@@ -44,7 +44,7 @@ I did not take that as proof that I was right. I took it as a reminder that impr
 
 My approach is defense first. Defensive work should still face serious scrutiny, so friends and associates on the offensive side test it against real attacks.
 
-When an engagement needs skills beyond my own, trusted specialists join the team. That may include penetration testing or telecommunications expertise for call centers. The purpose is to bring the right experience to the problem while keeping responsibility and direction clear.
+When an engagement needs skills beyond my own, trusted specialists join the team. That may include telecommunications expertise for call centers, or penetration testing, which is available through a trusted partner and scoped and quoted separately. The purpose is to bring the right experience to the problem while keeping responsibility and direction clear.
 
 For red team engagements, I may work with Lorikeet Security, and for call center and telecommunications work, I may work with Call Theory. Both are trusted partners, but I scope any partner work with the client, require the client’s written consent, and keep responsibility for and direction of the engagement.
 

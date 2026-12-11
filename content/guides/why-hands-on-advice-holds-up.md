@@ -14,7 +14,7 @@ Renegade Penguin approaches advisory work from about 16 years of hands-on securi
 
 That background changes how I read a plan. One approach checks whether the document contains the expected controls. A hands-on approach also checks whether those controls exist, work as described and remain useful when part of the environment is unavailable.
 
-The same thinking applies beyond computers. When authorized and carefully scoped, physical penetration testing, lock-picking knowledge, open source intelligence research and impersonation scenarios can help assess how someone might enter a building or organization. The goal is defense first: understand the practical path, then decide what needs attention.
+The same thinking applies beyond computers. Understanding physical access, lock-picking, open source intelligence research and impersonation scenarios helps explain how someone might enter a building or organization, and authorized, scoped assessments inform defensive advice. The goal is defense first: understand the practical path, then decide what needs attention.
 
 Advice is vendor-neutral. Renegade Penguin does not resell products, accept referral fees or turn recommendations into product sales. [How Renegade Penguin works](/how-we-work/) explains that model in more detail.
 

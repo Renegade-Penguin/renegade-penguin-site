@@ -90,7 +90,7 @@ rc=0
 python3 -I scripts/check-claims.py "$d/out" >/dev/null 2>&1 || rc=$?
 [ "$rc" = "1" ] || soft "banned phrase in data/pricing.toml: check-claims expected exit 1, got $rc"
 
-d="$(scratch no-tier '[projects]
+d="$(scratch no-tier '[build]
 hourly = "H"
 retainer = "R"
 minimum = "M"
@@ -120,8 +120,8 @@ d = tomllib.load(open("data/pricing.toml", "rb"))
 want = {
     "advisory": ("hourly", "incident", "retainer_small", "retainer_standard", "retainer_plus", "retainer_terms", "extra_hours"),
     "assessment": ("price", "credit", "small_practice"),
-    "projects": ("minimum", "hourly", "drivers"),
-    "ai_review": ("minimum", "drivers"),
+    "build": ("minimum", "drivers", "ai_review"),
+    "augmentation": ("rate", "drivers"),
     "speaking": ("keynote", "virtual", "workshops", "community", "drivers"),
 }
 assert set(d) == set(want), sorted(d)

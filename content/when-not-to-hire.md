@@ -28,7 +28,7 @@ The same honesty applies after an engagement starts. If the work no longer needs
 
 Renegade Penguin does not accept commissions for recommendations and has no reseller ties. Advice is based on the client’s needs, risks, constraints, and existing environment. There are no sacred cows, including tools the client already owns or tools that have worked well elsewhere.
 
-Sometimes a project needs expertise outside one person’s lane. A network of specialists, including experts in telecom for call centers and penetration testing, can be brought in when appropriate. Their role, cost, and relationship to the work are disclosed before they are engaged.
+Sometimes a project needs expertise outside one person’s lane. Penetration testing is available through a trusted partner, scoped and quoted separately. A network of specialists, including experts in telecom for call centers, can be brought in when appropriate. Their role, cost, and relationship to the work are disclosed before they are engaged.
 
 Anything that could reasonably change the advice will be disclosed. If a conflict cannot be handled clearly, the work should go to someone else.
 

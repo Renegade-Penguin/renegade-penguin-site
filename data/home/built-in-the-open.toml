@@ -31,3 +31,18 @@ url = "https://github.com/ChiefGyk3D/typo-sniper"
 title = "Patch-Gremlin"
 body = "Automated Debian and RHEL-based update notifications with Discord, Teams, Slack, and Matrix support"
 url = "https://github.com/ChiefGyk3D/Patch-Gremlin"
+
+[[items]]
+title = "AI-security-crash-course"
+body = "AI and Security: A Crash Course, with talk materials"
+url = "https://github.com/ChiefGyk3D/AI-security-crash-course"
+
+[[items]]
+title = "Scrum Around and Find Out"
+body = "Board as code for GitHub Projects, a bring-your-own-App Action, and a playbook for running Claude, Codex and Copilot as one team"
+url = "https://github.com/ChiefGyk3D/scrum-around-and-find-out"
+
+[[items]]
+title = "Strategic Herding of IT Tasks"
+body = "A portable, provider-neutral harness of roles, packs and habits for people new to working with AI assistants"
+url = "https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks"

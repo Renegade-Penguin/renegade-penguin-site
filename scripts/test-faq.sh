@@ -28,13 +28,13 @@ EXPECT = {
             ("How does the advisory engagement begin?", "It begins with a one-time paid assessment. Part of that fee is credited if the organization signs a retainer within 60 days."),
             ("Is the retainer a long-term commitment?", "No. The retainer runs month to month with no lock-in."),
             ("What does ongoing advisory work include?", "It can include roadmaps, policy and risk ownership, vendor evaluation, incident preparation, leadership reporting, and reviews of contracts and security questionnaires."),
-            ("What is outside the advisory retainer?", "It is not a managed security service, help desk, outsourced IT department, penetration test, legal opinion, or assurance against incidents. Hands-on engineering is scoped as a separate project."),
+            ("What is outside the advisory retainer?", "It is not a managed security service, help desk, outsourced IT department, penetration test, legal opinion, or assurance against incidents. Hands-on engineering is scoped as a separate program build or team augmentation engagement."),
         ],
     ),
     "/services/projects/": (
-        "Renegade Penguin handles fixed-scope defensive engineering, hardening, and AI security reviews. These projects are for organizations that need defined security work, documented deliverables, and clear exclusions.",
+        "Renegade Penguin builds cybersecurity programs from scratch for growing small and midsize organizations and works alongside existing IT and security teams to augment or change what they have. Each engagement has documented deliverables and clear exclusions.",
         [
-            ("What systems can a defensive engineering project cover?", "Projects can cover identity and access, endpoints, servers, networks, cloud services, SaaS, logging, recovery, secure baselines, incident playbooks, architecture, and data flows."),
+            ("What systems can a program build or augmentation engagement cover?", "Engagements can cover identity and access, endpoints, servers, networks, cloud services, SaaS, logging, recovery, secure baselines, incident playbooks, architecture, and data flows."),
             ("Can a project include a security roadmap?", "Yes. Roadmaps can be aligned to NIST CSF, CIS Controls, ISO 27001, or the HIPAA Security Rule."),
             ("How is a project scoped and quoted?", "A scoping call establishes the work before it is quoted. The written scope defines the deliverables and exclusions."),
             ("What can the final deliverables include?", "Deliverables may include findings, prioritized recommendations, configuration changes, diagrams, runbooks, decision records, and a handoff session."),
@@ -45,7 +45,7 @@ EXPECT = {
         [
             ("Does every advisory engagement start with an assessment?", "Yes. Ongoing advisory work starts with a paid assessment before moving to a retainer."),
             ("How do retainers work?", "Retainers run month to month with 30 days notice. Unused hours reset each month, with limited carry."),
-            ("What is excluded from the listed starting points?", "Unless included in writing, fees exclude licenses, hardware, travel, taxes, legal services, penetration testing, continuous monitoring, managed services, emergency response, and outside specialists."),
+            ("What is excluded from the listed starting points?", "Unless included in writing, fees exclude licenses, hardware, travel, taxes, legal services, penetration testing, continuous monitoring, managed services, emergency response, and outside specialists. Penetration testing is available through a trusted partner, scoped and quoted separately."),
             ("Does Renegade Penguin charge for speaking and education?", "Fees apply to corporate and vendor speaking. Community and non-corporate education is free, provided at cost, or arranged separately."),
         ],
     ),
