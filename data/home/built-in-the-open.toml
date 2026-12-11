@@ -33,7 +33,7 @@ body = "Automated Debian and RHEL-based update notifications with Discord, Teams
 url = "https://github.com/ChiefGyk3D/Patch-Gremlin"
 
 [[items]]
-title = "AI-security-crash-course"
+title = "AI Security Crash Course"
 body = "AI and Security: A Crash Course, with talk materials"
 url = "https://github.com/ChiefGyk3D/AI-security-crash-course"
 
