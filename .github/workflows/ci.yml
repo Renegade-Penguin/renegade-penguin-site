@@ -26,7 +26,7 @@ concurrency:
 
 jobs:
   ci:
-    uses: ChiefGyk3D/git-your-ship-together/.github/workflows/parallel-ci.yml@fec44540523f39f3432f216d4f409c447d663d36 # v1.42.0
+    uses: ChiefGyk3D/git-your-ship-together/.github/workflows/parallel-ci.yml@82443f4b25cf573d140dcfd6e0128feebe10a41d # v1.43.0
     permissions:
       contents: read
     with:
@@ -76,7 +76,7 @@ jobs:
         ]
 
   shell:
-    uses: ChiefGyk3D/git-your-ship-together/.github/workflows/bash-ci.yml@fec44540523f39f3432f216d4f409c447d663d36 # v1.42.0
+    uses: ChiefGyk3D/git-your-ship-together/.github/workflows/bash-ci.yml@82443f4b25cf573d140dcfd6e0128feebe10a41d # v1.43.0
     permissions:
       contents: read
       pull-requests: read   # bash-ci v1.42.0 classifier job reads the changed-file list
@@ -87,7 +87,7 @@ jobs:
       timeout-minutes: 20
 
   security:
-    uses: ChiefGyk3D/git-your-ship-together/.github/workflows/security.yml@fec44540523f39f3432f216d4f409c447d663d36 # v1.42.0
+    uses: ChiefGyk3D/git-your-ship-together/.github/workflows/security.yml@82443f4b25cf573d140dcfd6e0128feebe10a41d # v1.43.0
     permissions:
       contents: read
       security-events: write
